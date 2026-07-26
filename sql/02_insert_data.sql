@@ -1,0 +1,2 @@
+-- Placeholder file for sample data insertion scripts.
+-- SQL implementation will be added in a future stage.

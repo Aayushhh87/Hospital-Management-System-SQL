@@ -1,0 +1,2 @@
+-- Placeholder file for stored procedures.
+-- SQL implementation will be added in a future stage.

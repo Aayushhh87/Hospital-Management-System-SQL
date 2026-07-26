@@ -1,0 +1,2 @@
+-- Placeholder file for analytical and operational SQL queries.
+-- SQL implementation will be added in a future stage.
