@@ -1,2 +1,0 @@
--- Placeholder file for database views.
--- SQL implementation will be added in a future stage.
